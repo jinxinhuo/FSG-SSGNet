@@ -1,0 +1,49 @@
+----------------- Options ---------------
+             aspect_ratio: 1.0                           
+                batchSize: 1                             
+          checkpoints_dir: ./checkpoints/                
+                 dataroot: /home/image1325_user/disk4/colorization/kaist/256	[default: None]
+             dataset_mode: unaligned                     
+               display_id: 0                             
+             display_port: 8097                          
+           display_server: http://localhost              
+          display_winsize: 256                           
+               fineSize_h: 256                           
+               fineSize_w: 256                           
+                  gpu_ids: 2                             
+                 how_many: 1000                          
+                init_type: normal                        
+                 input_nc: 3                             
+                  isTrain: False                         	[default: None]
+               loadSize_h: 256                           
+               loadSize_w: 256                           
+         max_dataset_size: inf                           
+                    model: pix2pix                       
+                 nThreads: 2                             
+               n_layers_D: 3                             
+                     name: KAISTconcat1111               	[default: experiment_name]
+                      ndf: 32                            
+                      ngf: 32                            
+               no_dropout: False                         
+                  no_flip: True                          
+                     norm: instance                      
+                    ntest: inf                           
+                output_nc: 3                             
+                    phase: test_all/test                 
+           resize_or_crop: resize_and_crop               
+              results_dir: ./results/                    
+           serial_batches: True                          
+                   suffix:                               
+                  use_GAN: 1                             
+            use_condition: 1                             
+                use_wandb: False                         
+                  verbose: False                         
+                    w_gan: 0.03                          
+                     w_ss: 1.25                          
+                     w_tv: 1                             
+                    w_vgg: 1.5                           
+          which_direction: AtoB                          
+              which_epoch: latest                        
+         which_model_netD: basic                         
+         which_model_netG: Unet3                         
+----------------- End -------------------
