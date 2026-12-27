@@ -105,7 +105,7 @@ def define_G(input_nc, output_nc, ngf, which_model_netG, norm='batch', use_dropo
     # elif which_model_netG == 'MSUNet':
     #     netG = MSUNet()
     elif which_model_netG == 'Unet3':
-        netG = PixColor1()
+        netG = FSG_SSGNet()
     elif which_model_netG == 'unet_256':
         netG = UnetGenerator(input_nc, output_nc, 8, ngf, norm_layer=norm_layer, use_dropout=use_dropout)
     else:
@@ -1037,10 +1037,10 @@ class MS_Refine_Net(nn.Module):
         out = x + residual
 
         return out
-class PixColor1(nn.Module):
+class FSG_SSGNet(nn.Module):
 
     def __init__(self):
-        super(PixColor1, self).__init__()
+        super(FSG_SSGNet, self).__init__()
         # self.conditioning_network = conditioning_network()
         self.conditioning_network = NestedUNetEncoder()
 
